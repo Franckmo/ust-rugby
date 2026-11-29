@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-11-29T13:46:00+00:00",
+  "lastChecked": "2026-11-29T14:05:45+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -177,7 +177,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-11-29T13:46:00+00:00",
+      "gamesUpdatedAt": "2026-11-29T14:05:45+00:00",
       "standings": [
         {
           "club": "Saint-Jean-en-Royans",
@@ -240,7 +240,7 @@
           "played": 9
         }
       ],
-      "standingsUpdatedAt": "2026-11-29T13:46:00+00:00"
+      "standingsUpdatedAt": "2026-11-29T14:05:45+00:00"
     },
     "espoirs": {
       "games": [
@@ -331,7 +331,7 @@
           "home": "Tours",
           "away": "Bièvre Saint-Geoirs",
           "status": "live",
-          "homeScore": 24,
+          "homeScore": 36,
           "awayScore": 0
         },
         {
@@ -419,7 +419,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-11-29T13:46:00+00:00",
+      "gamesUpdatedAt": "2026-11-29T14:05:45+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -482,7 +482,7 @@
           "played": 9
         }
       ],
-      "standingsUpdatedAt": "2026-11-29T13:46:00+00:00"
+      "standingsUpdatedAt": "2026-11-29T14:05:45+00:00"
     }
   }
 }
