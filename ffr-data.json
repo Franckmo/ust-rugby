@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-11-29T15:31:44+00:00",
+  "lastChecked": "2026-11-29T15:46:02+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -179,7 +179,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-11-29T15:31:44+00:00",
+      "gamesUpdatedAt": "2026-11-29T15:46:02+00:00",
       "standings": [
         {
           "club": "Saint-Jean-en-Royans",
@@ -242,7 +242,7 @@
           "played": 9
         }
       ],
-      "standingsUpdatedAt": "2026-11-29T15:31:44+00:00"
+      "standingsUpdatedAt": "2026-11-29T15:46:02+00:00"
     },
     "espoirs": {
       "games": [
@@ -421,12 +421,12 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-11-29T15:31:44+00:00",
+      "gamesUpdatedAt": "2026-11-29T15:46:02+00:00",
       "standings": [
         {
           "club": "Issoire",
-          "points": 48,
-          "played": 10
+          "points": 43,
+          "played": 9
         },
         {
           "club": "Montmélian",
@@ -436,17 +436,17 @@
         {
           "club": "Saint-Jean-en-Royans",
           "points": 34,
-          "played": 10
-        },
-        {
-          "club": "Nuits-Saint-Georges",
-          "points": 29,
-          "played": 10
+          "played": 9
         },
         {
           "club": "Saint-Malo",
           "points": 26,
           "played": 10
+        },
+        {
+          "club": "Nuits-Saint-Georges",
+          "points": 25,
+          "played": 9
         },
         {
           "club": "Tours",
@@ -455,8 +455,8 @@
         },
         {
           "club": "Courbevoie",
-          "points": 22,
-          "played": 10
+          "points": 21,
+          "played": 9
         },
         {
           "club": "Beauvais",
@@ -484,7 +484,7 @@
           "played": 10
         }
       ],
-      "standingsUpdatedAt": "2026-11-29T15:16:16+00:00"
+      "standingsUpdatedAt": "2026-11-29T15:46:02+00:00"
     }
   }
 }
