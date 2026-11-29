@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-11-29T14:45:57+00:00",
+  "lastChecked": "2026-11-29T15:05:51+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -91,7 +91,7 @@
           "home": "Tours",
           "away": "Bièvre Saint-Geoirs",
           "status": "live",
-          "homeScore": 0,
+          "homeScore": 7,
           "awayScore": 8
         },
         {
@@ -179,7 +179,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-11-29T14:45:57+00:00",
+      "gamesUpdatedAt": "2026-11-29T15:05:51+00:00",
       "standings": [
         {
           "club": "Saint-Jean-en-Royans",
@@ -242,7 +242,7 @@
           "played": 9
         }
       ],
-      "standingsUpdatedAt": "2026-11-29T14:45:57+00:00"
+      "standingsUpdatedAt": "2026-11-29T15:05:51+00:00"
     },
     "espoirs": {
       "games": [
@@ -421,7 +421,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-11-29T14:45:57+00:00",
+      "gamesUpdatedAt": "2026-11-29T15:05:51+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -449,19 +449,19 @@
           "played": 9
         },
         {
+          "club": "Tours",
+          "points": 24,
+          "played": 10
+        },
+        {
           "club": "Courbevoie",
           "points": 21,
           "played": 9
         },
         {
-          "club": "Tours",
-          "points": 19,
-          "played": 9
-        },
-        {
           "club": "Beauvais",
-          "points": 16,
-          "played": 9
+          "points": 20,
+          "played": 10
         },
         {
           "club": "Paris UC",
@@ -475,16 +475,16 @@
         },
         {
           "club": "Auxerre",
-          "points": 10,
-          "played": 9
+          "points": 11,
+          "played": 10
         },
         {
           "club": "Bièvre Saint-Geoirs",
           "points": 8,
-          "played": 9
+          "played": 10
         }
       ],
-      "standingsUpdatedAt": "2026-11-29T14:45:57+00:00"
+      "standingsUpdatedAt": "2026-11-29T15:05:51+00:00"
     }
   }
 }
