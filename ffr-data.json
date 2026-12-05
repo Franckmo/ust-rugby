@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-12-05T20:46:20+00:00",
+  "lastChecked": "2026-12-05T21:05:49+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -179,7 +179,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-05T20:46:20+00:00",
+      "gamesUpdatedAt": "2026-12-05T21:05:49+00:00",
       "standings": [
         {
           "club": "Tours",
@@ -242,7 +242,7 @@
           "played": 10
         }
       ],
-      "standingsUpdatedAt": "2026-12-05T20:46:20+00:00"
+      "standingsUpdatedAt": "2026-12-05T21:05:49+00:00"
     },
     "espoirs": {
       "games": [
@@ -421,7 +421,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-05T20:46:20+00:00",
+      "gamesUpdatedAt": "2026-12-05T21:05:49+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -484,7 +484,7 @@
           "played": 10
         }
       ],
-      "standingsUpdatedAt": "2026-12-05T20:46:20+00:00"
+      "standingsUpdatedAt": "2026-12-05T21:05:49+00:00"
     }
   }
 }
