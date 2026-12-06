@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-12-06T14:16:21+00:00",
+  "lastChecked": "2026-12-06T14:31:18+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -99,7 +99,9 @@
           "time": "15:15",
           "home": "Paris UC",
           "away": "Tours",
-          "status": "scheduled"
+          "status": "live",
+          "homeScore": 7,
+          "awayScore": 0
         },
         {
           "date": "2026-12-13",
@@ -179,7 +181,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-06T14:16:21+00:00",
+      "gamesUpdatedAt": "2026-12-06T14:31:18+00:00",
       "standings": [
         {
           "club": "Tours",
@@ -242,7 +244,7 @@
           "played": 10
         }
       ],
-      "standingsUpdatedAt": "2026-12-06T14:16:21+00:00"
+      "standingsUpdatedAt": "2026-12-06T14:31:18+00:00"
     },
     "espoirs": {
       "games": [
@@ -341,9 +343,9 @@
           "time": "13:30",
           "home": "Paris UC",
           "away": "Tours",
-          "status": "live",
+          "status": "finished",
           "homeScore": 32,
-          "awayScore": 15
+          "awayScore": 22
         },
         {
           "date": "2026-12-13",
@@ -423,7 +425,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-06T14:16:21+00:00",
+      "gamesUpdatedAt": "2026-12-06T14:31:18+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -486,7 +488,7 @@
           "played": 10
         }
       ],
-      "standingsUpdatedAt": "2026-12-06T14:16:21+00:00"
+      "standingsUpdatedAt": "2026-12-06T14:31:18+00:00"
     }
   }
 }
