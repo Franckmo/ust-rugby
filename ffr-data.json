@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-12-06T15:31:16+00:00",
+  "lastChecked": "2026-12-06T15:45:59+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -101,7 +101,7 @@
           "away": "Tours",
           "status": "live",
           "homeScore": 10,
-          "awayScore": 19
+          "awayScore": 26
         },
         {
           "date": "2026-12-13",
@@ -181,7 +181,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-06T15:31:16+00:00",
+      "gamesUpdatedAt": "2026-12-06T15:45:59+00:00",
       "standings": [
         {
           "club": "Tours",
@@ -244,7 +244,7 @@
           "played": 10
         }
       ],
-      "standingsUpdatedAt": "2026-12-06T15:31:16+00:00"
+      "standingsUpdatedAt": "2026-12-06T15:45:59+00:00"
     },
     "espoirs": {
       "games": [
@@ -425,7 +425,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-06T15:31:16+00:00",
+      "gamesUpdatedAt": "2026-12-06T15:45:59+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -444,8 +444,8 @@
         },
         {
           "club": "Nuits-Saint-Georges",
-          "points": 29,
-          "played": 10
+          "points": 31,
+          "played": 11
         },
         {
           "club": "Saint-Malo",
@@ -455,7 +455,7 @@
         {
           "club": "Tours",
           "points": 24,
-          "played": 10
+          "played": 11
         },
         {
           "club": "Courbevoie",
@@ -464,18 +464,18 @@
         },
         {
           "club": "Beauvais",
-          "points": 20,
-          "played": 10
+          "points": 21,
+          "played": 11
         },
         {
           "club": "Paris UC",
-          "points": 17,
-          "played": 10
+          "points": 21,
+          "played": 11
         },
         {
           "club": "Annecy",
-          "points": 14,
-          "played": 10
+          "points": 18,
+          "played": 11
         },
         {
           "club": "Auxerre",
@@ -484,11 +484,11 @@
         },
         {
           "club": "Bièvre Saint-Geoirs",
-          "points": 8,
-          "played": 10
+          "points": 10,
+          "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-06T15:31:16+00:00"
+      "standingsUpdatedAt": "2026-12-06T15:45:59+00:00"
     }
   }
 }
