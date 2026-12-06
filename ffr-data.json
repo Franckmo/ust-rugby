@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-12-06T16:21:47+00:00",
+  "lastChecked": "2026-12-06T16:31:17+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -181,7 +181,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-06T16:21:47+00:00",
+      "gamesUpdatedAt": "2026-12-06T16:31:17+00:00",
       "standings": [
         {
           "club": "Tours",
@@ -244,7 +244,7 @@
           "played": 10
         }
       ],
-      "standingsUpdatedAt": "2026-12-06T16:21:47+00:00"
+      "standingsUpdatedAt": "2026-12-06T16:31:17+00:00"
     },
     "espoirs": {
       "games": [
@@ -425,7 +425,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-06T16:21:47+00:00",
+      "gamesUpdatedAt": "2026-12-06T16:31:17+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -433,13 +433,13 @@
           "played": 10
         },
         {
-          "club": "Montmélian",
-          "points": 37,
-          "played": 10
+          "club": "Saint-Jean-en-Royans",
+          "points": 39,
+          "played": 11
         },
         {
-          "club": "Saint-Jean-en-Royans",
-          "points": 34,
+          "club": "Montmélian",
+          "points": 37,
           "played": 10
         },
         {
@@ -448,19 +448,19 @@
           "played": 11
         },
         {
+          "club": "Courbevoie",
+          "points": 27,
+          "played": 11
+        },
+        {
           "club": "Saint-Malo",
           "points": 26,
-          "played": 10
+          "played": 11
         },
         {
           "club": "Tours",
           "points": 24,
           "played": 11
-        },
-        {
-          "club": "Courbevoie",
-          "points": 22,
-          "played": 10
         },
         {
           "club": "Beauvais",
@@ -480,7 +480,7 @@
         {
           "club": "Auxerre",
           "points": 11,
-          "played": 10
+          "played": 11
         },
         {
           "club": "Bièvre Saint-Geoirs",
@@ -488,7 +488,7 @@
           "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-06T16:21:47+00:00"
+      "standingsUpdatedAt": "2026-12-06T16:31:17+00:00"
     }
   }
 }
