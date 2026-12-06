@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-12-06T17:31:33+00:00",
+  "lastChecked": "2026-12-06T17:46:12+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -181,37 +181,37 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-06T17:31:33+00:00",
+      "gamesUpdatedAt": "2026-12-06T17:46:12+00:00",
       "standings": [
+        {
+          "club": "Tours",
+          "points": 43,
+          "played": 11
+        },
         {
           "club": "Saint-Jean-en-Royans",
           "points": 41,
           "played": 11
         },
         {
-          "club": "Tours",
-          "points": 38,
-          "played": 10
-        },
-        {
           "club": "Beauvais",
-          "points": 33,
-          "played": 10
+          "points": 38,
+          "played": 11
         },
         {
           "club": "Montmélian",
-          "points": 33,
-          "played": 10
+          "points": 38,
+          "played": 11
         },
         {
           "club": "Issoire",
           "points": 33,
-          "played": 10
+          "played": 11
         },
         {
           "club": "Courbevoie",
-          "points": 30,
-          "played": 9
+          "points": 32,
+          "played": 10
         },
         {
           "club": "Nuits-Saint-Georges",
@@ -230,21 +230,21 @@
         },
         {
           "club": "Saint-Malo",
-          "points": 17,
-          "played": 10
+          "points": 19,
+          "played": 11
         },
         {
           "club": "Paris UC",
           "points": 11,
-          "played": 10
+          "played": 11
         },
         {
           "club": "Annecy",
           "points": 10,
-          "played": 10
+          "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-06T17:31:33+00:00"
+      "standingsUpdatedAt": "2026-12-06T17:46:12+00:00"
     },
     "espoirs": {
       "games": [
@@ -425,7 +425,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-06T17:31:33+00:00",
+      "gamesUpdatedAt": "2026-12-06T17:46:12+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -488,7 +488,7 @@
           "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-06T17:31:33+00:00"
+      "standingsUpdatedAt": "2026-12-06T17:46:12+00:00"
     }
   }
 }
