@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-12-12T00:29:18+00:00",
+  "lastChecked": "2026-12-12T23:04:51+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -181,7 +181,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-12T00:29:18+00:00",
+      "gamesUpdatedAt": "2026-12-12T23:04:51+00:00",
       "standings": [
         {
           "club": "Tours",
@@ -209,19 +209,19 @@
           "played": 11
         },
         {
+          "club": "Nuits-Saint-Georges",
+          "points": 32,
+          "played": 11
+        },
+        {
           "club": "Courbevoie",
           "points": 32,
           "played": 10
         },
         {
-          "club": "Nuits-Saint-Georges",
-          "points": 28,
-          "played": 10
-        },
-        {
           "club": "Bièvre Saint-Geoirs",
-          "points": 24,
-          "played": 11
+          "points": 28,
+          "played": 12
         },
         {
           "club": "Auxerre",
@@ -230,13 +230,13 @@
         },
         {
           "club": "Saint-Malo",
-          "points": 19,
-          "played": 11
+          "points": 20,
+          "played": 12
         },
         {
           "club": "Paris UC",
-          "points": 11,
-          "played": 11
+          "points": 12,
+          "played": 12
         },
         {
           "club": "Annecy",
@@ -244,7 +244,7 @@
           "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-12T00:29:18+00:00"
+      "standingsUpdatedAt": "2026-12-12T23:04:51+00:00"
     },
     "espoirs": {
       "games": [
@@ -425,7 +425,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-12T00:29:18+00:00",
+      "gamesUpdatedAt": "2026-12-12T23:04:51+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -488,7 +488,7 @@
           "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-12T00:29:18+00:00"
+      "standingsUpdatedAt": "2026-12-12T23:04:51+00:00"
     }
   }
 }
