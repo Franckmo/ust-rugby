@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-12-12T23:04:51+00:00",
+  "lastChecked": "2026-12-13T13:22:02+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -181,7 +181,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-12T23:04:51+00:00",
+      "gamesUpdatedAt": "2026-12-13T13:22:02+00:00",
       "standings": [
         {
           "club": "Tours",
@@ -244,7 +244,7 @@
           "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-12T23:04:51+00:00"
+      "standingsUpdatedAt": "2026-12-13T13:22:02+00:00"
     },
     "espoirs": {
       "games": [
@@ -352,7 +352,9 @@
           "time": "13:30",
           "home": "Tours",
           "away": "Annecy",
-          "status": "scheduled"
+          "status": "live",
+          "homeScore": 10,
+          "awayScore": 5
         },
         {
           "date": "2027-01-10",
@@ -425,7 +427,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-12T23:04:51+00:00",
+      "gamesUpdatedAt": "2026-12-13T13:22:02+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -454,8 +456,8 @@
         },
         {
           "club": "Saint-Malo",
-          "points": 26,
-          "played": 11
+          "points": 27,
+          "played": 12
         },
         {
           "club": "Tours",
@@ -478,17 +480,17 @@
           "played": 11
         },
         {
+          "club": "Bièvre Saint-Geoirs",
+          "points": 14,
+          "played": 12
+        },
+        {
           "club": "Auxerre",
           "points": 11,
           "played": 11
-        },
-        {
-          "club": "Bièvre Saint-Geoirs",
-          "points": 10,
-          "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-12T23:04:51+00:00"
+      "standingsUpdatedAt": "2026-12-13T13:22:02+00:00"
     }
   }
 }
