@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-12-13T14:16:01+00:00",
+  "lastChecked": "2026-12-13T14:31:14+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -108,7 +108,9 @@
           "time": "15:15",
           "home": "Tours",
           "away": "Annecy",
-          "status": "scheduled"
+          "status": "live",
+          "homeScore": 12,
+          "awayScore": 0
         },
         {
           "date": "2027-01-10",
@@ -181,7 +183,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-13T14:16:01+00:00",
+      "gamesUpdatedAt": "2026-12-13T14:31:14+00:00",
       "standings": [
         {
           "club": "Tours",
@@ -244,7 +246,7 @@
           "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-13T14:16:01+00:00"
+      "standingsUpdatedAt": "2026-12-13T14:31:14+00:00"
     },
     "espoirs": {
       "games": [
@@ -427,7 +429,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-13T14:16:01+00:00",
+      "gamesUpdatedAt": "2026-12-13T14:31:14+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -490,7 +492,7 @@
           "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-13T14:16:01+00:00"
+      "standingsUpdatedAt": "2026-12-13T14:31:14+00:00"
     }
   }
 }
