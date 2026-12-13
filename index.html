@@ -44,12 +44,15 @@ el('matches').innerHTML=fixturesByTeam[team].filter(x=>(filter==='all'||(filter=
  const d=new Date(x[0]+'T12:00:00'),day=d.getDate(),month=d.toLocaleString('fr-FR',{month:'short'}),left=x[2]?'Tours':x[1],right=x[2]?x[1]:'Tours';
  const official=officialGames[team].find(g=>g.date===x[0]&&g.home===left&&g.away===right);
  const today=x[0]===new Date().toLocaleDateString('en-CA');
- const fresh=lastFFRCheck&&Number.isFinite(new Date(lastFFRCheck).getTime())&&(Date.now()-new Date(lastFFRCheck).getTime())<15*60*1000;
+ const scoreStamp=official?.scoreCheckedAt&&new Date(official.scoreCheckedAt);
+ const scoreKnown=scoreStamp&&Number.isFinite(scoreStamp.getTime());
+ const fresh=scoreKnown&&(Date.now()-scoreStamp.getTime())<15*60*1000;
+ const scoreTime=scoreKnown?scoreStamp.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):'non disponible';
  let status='';
  if(official?.status==='live'){
   const label=fresh?'● EN DIRECT FFR':'● DERNIER SCORE CONNU · à confirmer';
   const score=Number.isFinite(official.homeScore)&&Number.isFinite(official.awayScore)?'<div class="match-score">'+official.homeScore+' – '+official.awayScore+'</div>':'<div class="detail">Score non encore communiqué</div>';
-  status='<div class="match-state live-state">'+label+score+'<div class="detail">FFR vérifiée '+new Date(lastFFRCheck).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})+'</div></div>';
+  status='<div class="match-state live-state">'+label+score+'<div class="detail">Score FFR relevé à '+scoreTime+'</div></div>';
  } else if(official?.status==='finished'){
   status='<div class="match-state finished-state">✓ Terminé'+(Number.isFinite(official.homeScore)?'<div class="match-score">'+official.homeScore+' – '+official.awayScore+'</div>':'')+'</div>';
  } else if(today){
@@ -57,10 +60,10 @@ el('matches').innerHTML=fixturesByTeam[team].filter(x=>(filter==='all'||(filter=
  }
  return '<article class="match"><div class="date">'+day+'<small>'+month+' '+d.getFullYear()+'</small></div><span class="place">'+(x[2]?'🏠':'✈️')+'</span><div class="match-content"><strong>'+left+' ('+ord(rank(left))+') – '+right+' ('+ord(rank(right))+')</strong><div class="detail">'+(x[2]?'À domicile · stade Tonnellé':'À l’extérieur')+' · '+(x[3]||(team==='seniors'?'15h15':'13h30'))+' (horaire indicatif)</div>'+status+'</div></article>'
  }).join('')}
-let loadingFFR=false;
+let loadingFFR=false,lastClientRefresh=0;
 async function loadFFR(manual=false){
  if(loadingFFR)return;
- loadingFFR=true;
+ loadingFFR=true;lastClientRefresh=Date.now();
  const btn=el('refreshFFR');
  if(btn){btn.disabled=true;btn.textContent='↻ Lecture…'}
  const before=lastFFRCheck;
@@ -90,16 +93,24 @@ async function loadFFR(manual=false){
   const checkedAt=new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
   const changed=before!==lastFFRCheck;
   const age=Math.max(0,Date.now()-stamp.getTime());
-  const freshness=age>15*60*1000?'⚠ Données anciennes ('+Math.round(age/60000)+' min) · ':'';
-  el('sync-status').firstChild.textContent=freshness+(manual&&!changed?'Aucun nouveau relevé FFR · ':'Données FFR · ')+'source du '+stamp.toLocaleString('fr-FR')+' · consultée à '+checkedAt+' ';
+  const freshness=age>15*60*1000?'⚠ Collecte ancienne ('+Math.round(age/60000)+' min) · ':'';
+  const recentScore=officialGames[team].filter(g=>g.scoreCheckedAt&&Number.isFinite(new Date(g.scoreCheckedAt).getTime())).sort((a,b)=>new Date(b.scoreCheckedAt)-new Date(a.scoreCheckedAt))[0];
+  const scoreInfo=recentScore?' · Dernier score relevé à '+new Date(recentScore.scoreCheckedAt).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):' · Horodatage du score indisponible';
+  el('sync-status').firstChild.textContent=freshness+(manual&&!changed?'Aucun nouveau fichier publié · ':'Collecte FFR · ')+stamp.toLocaleString('fr-FR')+scoreInfo+' · téléphone : '+checkedAt+' ';
   render();
  }catch(err){console.warn('FFR indisponible, données locales conservées',err);if(manual)el('sync-status').firstChild.textContent='Impossible de consulter la FFR · données précédentes conservées ';}
  finally{loadingFFR=false;if(btn){btn.disabled=false;btn.textContent='↻ Recharger les données'}}
 }
 el('refreshFFR').addEventListener('click',()=>loadFFR(true));
-['team','view','filter','resultsFilter'].forEach(group=>{el(group).querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{if(group==='team')team=b.dataset.value;if(group==='view')view=b.dataset.value;if(group==='filter')filter=b.dataset.value;if(group==='resultsFilter')resultsFilter=b.dataset.value;el(group).querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));render()}))});render();loadFFR();setInterval(()=>{if(!document.hidden)loadFFR()},120000);
+['team','view','filter','resultsFilter'].forEach(group=>{el(group).querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{if(group==='team')team=b.dataset.value;if(group==='view')view=b.dataset.value;if(group==='filter')filter=b.dataset.value;if(group==='resultsFilter')resultsFilter=b.dataset.value;el(group).querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));render()}))});render();loadFFR();
+setInterval(()=>{
+ if(document.hidden)return;
+ const now=new Date();
+ const matchWindow=now.getDay()===0&&now.getHours()>=12&&now.getHours()<=20;
+ if(matchWindow||Date.now()-lastClientRefresh>=120000)loadFFR();
+},30000);
 // Vérifie aussi la version du code : recharger les données FFR ne met pas à jour l'interface.
-const APP_BUILD='2026-11-17-bilan-dynamique';
+const APP_BUILD='2026-12-13-freshness-score-v2';
 let checkingAppVersion=false;
 async function checkAppVersion(){
  if(checkingAppVersion||document.hidden)return;
@@ -113,7 +124,7 @@ async function checkAppVersion(){
  }catch(error){console.warn('Vérification de la version impossible',error)}
  finally{checkingAppVersion=false}
 }
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkAppVersion()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){loadFFR();checkAppVersion()}});
 setInterval(checkAppVersion,5*60*1000);
 if('serviceWorker'in navigator){
  window.addEventListener('load',async()=>{
