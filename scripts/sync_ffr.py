@@ -123,12 +123,24 @@ def main():
     prior={(x["date"],x["home"],x["away"]):x for x in previous.get("games",[])}
     for g in games:
      key=(g["date"],g["home"],g["away"])
-     if g["status"]!="finished" and prior.get(key,{}).get("status")=="finished":g=prior[key]
+     older=prior.get(key,{})
+     if g["status"]!="finished" and older.get("status")=="finished":
+      # Ne jamais rétrograder un résultat final déjà confirmé.
+      g=older
+     elif "homeScore" in g and "awayScore" in g and g["status"] in ("live","finished"):
+      # Horodatage d'une observation explicite du score, pas de la simple exécution du workflow.
+      g["scoreCheckedAt"]=out["lastChecked"]
+     elif older.get("status")=="live" and g["status"]=="scheduled":
+      # Le calendrier peut afficher « à venir » pendant le direct : conserver le dernier score observé.
+      g=dict(g,status="live",homeScore=older.get("homeScore"),awayScore=older.get("awayScore"))
+      if older.get("scoreCheckedAt"):g["scoreCheckedAt"]=older["scoreCheckedAt"]
+     elif older.get("scoreCheckedAt"):
+      g["scoreCheckedAt"]=older["scoreCheckedAt"]
      prior[key]=g
     for live_game in live[team]:
      key=(live_game["date"],live_game["home"],live_game["away"])
      if prior.get(key,{}).get("status")!="finished":
-      prior[key]=dict(prior.get(key,{}),**live_game)
+      prior[key]=dict(prior.get(key,{}),**live_game,scoreCheckedAt=out["lastChecked"])
     group["games"]=sorted(prior.values(),key=lambda x:(x["date"],x.get("time","")))
     group["gamesUpdatedAt"]=out["lastChecked"]
    except Exception as exc:errors.append(f"{team} calendrier: {exc}")
