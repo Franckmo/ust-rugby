@@ -94,8 +94,9 @@ async function loadFFR(manual=false){
   const changed=before!==lastFFRCheck;
   const age=Math.max(0,Date.now()-stamp.getTime());
   const freshness=age>15*60*1000?'⚠ Collecte ancienne ('+Math.round(age/60000)+' min) · ':'';
-  const recentScore=officialGames[team].filter(g=>g.scoreCheckedAt&&Number.isFinite(new Date(g.scoreCheckedAt).getTime())).sort((a,b)=>new Date(b.scoreCheckedAt)-new Date(a.scoreCheckedAt))[0];
-  const scoreInfo=recentScore?' · Dernier score relevé à '+new Date(recentScore.scoreCheckedAt).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):' · Horodatage du score indisponible';
+  const todayISO=new Date().toLocaleDateString('en-CA');
+  const recentScore=officialGames[team].filter(g=>g.date===todayISO&&Number.isFinite(g.homeScore)&&Number.isFinite(g.awayScore)&&g.scoreCheckedAt&&Number.isFinite(new Date(g.scoreCheckedAt).getTime())).sort((a,b)=>new Date(b.scoreCheckedAt)-new Date(a.scoreCheckedAt))[0];
+  const scoreInfo=recentScore?' · Dernier score relevé à '+new Date(recentScore.scoreCheckedAt).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):' · Aucun score du jour horodaté';
   el('sync-status').firstChild.textContent=freshness+(manual&&!changed?'Aucun nouveau fichier publié · ':'Collecte FFR · ')+stamp.toLocaleString('fr-FR')+scoreInfo+' · téléphone : '+checkedAt+' ';
   render();
  }catch(err){console.warn('FFR indisponible, données locales conservées',err);if(manual)el('sync-status').firstChild.textContent='Impossible de consulter la FFR · données précédentes conservées ';}
