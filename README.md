@@ -65,6 +65,16 @@ PWA installée sur Android / navigateur desktop
 - Ne jamais déclarer un correctif opérationnel sans vérifier la publication GitHub Pages et les **runs GitHub Actions**. Vérifier au moins le dernier fichier `ffr-data.json` et les journaux en cas de problème.
 - Mettre à jour ce README à chaque étape importante, pour que les futures conversations puissent reprendre le travail au même niveau.
 
+## Amélioration du suivi des scores — 13 décembre 2026
+
+- **PWA** : relecture de `ffr-data.json` toutes les **30 secondes le dimanche de 12 h à 20 h 59 (Europe/Paris)** si l'application est au premier plan, toutes les **2 minutes** hors de cette plage ; relecture dès le retour au premier plan. Le bouton « Recharger » relit seulement le fichier publié.
+- **Horodatages séparés** : `lastChecked` date une collecte GitHub ; le nouveau `scoreCheckedAt` date une **observation explicite d'un score** sur les pages FFR. Si la collecte ne retrouve pas le score, conserver son précédent horodatage.
+- **Affichage** : montrer l'heure de collecte, l'heure du score du jour quand elle est connue, et l'heure de consultation par le téléphone. Si le score n'a pas été effectivement observé depuis 15 minutes, afficher « DERNIER SCORE CONNU » et non « EN DIRECT FFR ».
+- **Anciennes données** : un score ne disposant pas de `scoreCheckedAt` est affiché sans heure de vérification jusqu'à la prochaine collecte ; les scores et classements existants sont conservés.
+- **Fréquence du déclenchement** : le workflow GitHub a déjà sa propre programmation de secours toutes les 5 minutes le dimanche, tandis que cron-job.org était configuré pour un envoi toutes les 5 minutes le dimanche (Europe/Paris). Aucune de ces programmations n'a été modifiée : vérifier la fréquence **réelle** sur le tableau de bord cron-job.org.
+- **Limite de fraîcheur** : les 30 secondes concernent la lecture sur le téléphone, pas les prélèvements FFR. GitHub Actions et les données de la FFR peuvent être retardés ; aucun direct à la seconde n'est garanti.
+- **Sécurité** : le jeton du déclenchement externe reste uniquement dans cron-job.org, pas dans GitHub ni dans les échanges.
+
 ## À poursuivre / contrôles
 
 - Vérifier durablement la détection de **fin de match**, la disparition de l'indication « direct » et l'apparition du résultat final.
