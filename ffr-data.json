@@ -1,6 +1,6 @@
 {
   "source": "FFR Mon Club House",
-  "lastChecked": "2026-12-13T14:31:14+00:00",
+  "lastChecked": "2026-12-13T14:36:23+00:00",
   "teams": {
     "seniors": {
       "games": [
@@ -11,7 +11,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 9,
-          "awayScore": 31
+          "awayScore": 31,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-09-13",
@@ -20,7 +21,8 @@
           "away": "Nuits-Saint-Georges",
           "status": "finished",
           "homeScore": 50,
-          "awayScore": 14
+          "awayScore": 14,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-09-20",
@@ -29,7 +31,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 13,
-          "awayScore": 26
+          "awayScore": 26,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-10-03",
@@ -38,7 +41,8 @@
           "away": "Issoire",
           "status": "finished",
           "homeScore": 28,
-          "awayScore": 25
+          "awayScore": 25,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-10-11",
@@ -47,7 +51,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 35,
-          "awayScore": 43
+          "awayScore": 43,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-10-18",
@@ -56,7 +61,8 @@
           "away": "Beauvais",
           "status": "finished",
           "homeScore": 37,
-          "awayScore": 38
+          "awayScore": 38,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-11-01",
@@ -65,7 +71,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 27,
-          "awayScore": 35
+          "awayScore": 35,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-11-08",
@@ -74,7 +81,8 @@
           "away": "Montmélian",
           "status": "finished",
           "homeScore": 43,
-          "awayScore": 18
+          "awayScore": 18,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-11-15",
@@ -83,7 +91,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 19,
-          "awayScore": 17
+          "awayScore": 17,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-11-29",
@@ -92,7 +101,8 @@
           "away": "Bièvre Saint-Geoirs",
           "status": "finished",
           "homeScore": 22,
-          "awayScore": 18
+          "awayScore": 18,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-12-06",
@@ -101,7 +111,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 10,
-          "awayScore": 31
+          "awayScore": 31,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-12-13",
@@ -110,7 +121,8 @@
           "away": "Annecy",
           "status": "live",
           "homeScore": 12,
-          "awayScore": 0
+          "awayScore": 0,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2027-01-10",
@@ -183,7 +195,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-13T14:31:14+00:00",
+      "gamesUpdatedAt": "2026-12-13T14:36:23+00:00",
       "standings": [
         {
           "club": "Tours",
@@ -246,7 +258,7 @@
           "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-13T14:31:14+00:00"
+      "standingsUpdatedAt": "2026-12-13T14:36:23+00:00"
     },
     "espoirs": {
       "games": [
@@ -257,7 +269,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 39,
-          "awayScore": 40
+          "awayScore": 40,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-09-13",
@@ -266,7 +279,8 @@
           "away": "Nuits-Saint-Georges",
           "status": "finished",
           "homeScore": 13,
-          "awayScore": 15
+          "awayScore": 15,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-09-20",
@@ -275,7 +289,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 38,
-          "awayScore": 14
+          "awayScore": 14,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-10-03",
@@ -284,7 +299,8 @@
           "away": "Issoire",
           "status": "finished",
           "homeScore": 15,
-          "awayScore": 36
+          "awayScore": 36,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-10-11",
@@ -293,7 +309,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 19,
-          "awayScore": 20
+          "awayScore": 20,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-10-18",
@@ -302,7 +319,8 @@
           "away": "Beauvais",
           "status": "finished",
           "homeScore": 30,
-          "awayScore": 7
+          "awayScore": 7,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-11-01",
@@ -311,7 +329,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 29,
-          "awayScore": 17
+          "awayScore": 17,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-11-08",
@@ -320,7 +339,8 @@
           "away": "Montmélian",
           "status": "finished",
           "homeScore": 24,
-          "awayScore": 10
+          "awayScore": 10,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-11-15",
@@ -329,7 +349,8 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 10,
-          "awayScore": 5
+          "awayScore": 5,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-11-29",
@@ -338,7 +359,8 @@
           "away": "Bièvre Saint-Geoirs",
           "status": "finished",
           "homeScore": 41,
-          "awayScore": 0
+          "awayScore": 0,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-12-06",
@@ -347,16 +369,18 @@
           "away": "Tours",
           "status": "finished",
           "homeScore": 32,
-          "awayScore": 22
+          "awayScore": 22,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2026-12-13",
           "time": "13:30",
           "home": "Tours",
           "away": "Annecy",
-          "status": "live",
+          "status": "finished",
           "homeScore": 32,
-          "awayScore": 10
+          "awayScore": 10,
+          "scoreCheckedAt": "2026-12-13T14:36:23+00:00"
         },
         {
           "date": "2027-01-10",
@@ -429,7 +453,7 @@
           "status": "scheduled"
         }
       ],
-      "gamesUpdatedAt": "2026-12-13T14:31:14+00:00",
+      "gamesUpdatedAt": "2026-12-13T14:36:23+00:00",
       "standings": [
         {
           "club": "Issoire",
@@ -492,7 +516,7 @@
           "played": 11
         }
       ],
-      "standingsUpdatedAt": "2026-12-13T14:31:14+00:00"
+      "standingsUpdatedAt": "2026-12-13T14:36:23+00:00"
     }
   }
 }
